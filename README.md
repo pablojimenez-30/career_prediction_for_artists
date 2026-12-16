@@ -13,6 +13,13 @@ An analysis of the music industry using data from MusicBrainz, a collaborative m
 
 We loaded the MusicBrainz datasets into BigQuery with Fivetran, then cleaned, filtered and joined the data with SQL, using Python for part of the analysis. Finally, we created our KPIs and built an interactive dashboard in Looker Studio.
 
+## Dashboards
+
+
+[View the interactive dashboard](https://datastudio.google.com/reporting/dd515e71-73e4-4b90-97bc-d5cef99f4897)
+
+I built the Artist Trajectory page and [your second page].
+
 ## Team
 
 Pablo, Cristiano, Daniel and Harrison. The `sql` folder contains the queries I (Pablo) wrote.
