@@ -18,7 +18,7 @@ We loaded the MusicBrainz datasets into BigQuery with Fivetran, then cleaned, fi
 
 [View the interactive dashboard](https://datastudio.google.com/reporting/dd515e71-73e4-4b90-97bc-d5cef99f4897)
 
-I built the Artist Trajectory page and [your second page].
+I built the Genre Popularity and Artist Trajectory pages.
 
 ## Team
 
